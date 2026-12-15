@@ -11,6 +11,12 @@ When a video says *comment a keyword*, the guide lives here, free, no sign-up.
 | Guide | What you get |
 | --- | --- |
 | [**Cybersecurity from zero in 2027**](https://sysadminsam-sec.github.io/roadmap/) | The 6-step order I'd follow, with free resources for every step |
+| [**Learn AI from scratch in 2027**](https://sysadminsam-sec.github.io/ai/) | Python to LLM agents in 6 steps, with free resources for every one |
+| [**Software engineering in the AI era**](https://sysadminsam-sec.github.io/code/) | The 6-step order to learn to code when AI writes half of it |
+| [**Web development from scratch in 2027**](https://sysadminsam-sec.github.io/web/) | HTML to a live site in 6 steps, with free resources for every one |
+| [**Cloud engineering from scratch in 2027**](https://sysadminsam-sec.github.io/cloud/) | Linux to the Cloud Resume Challenge, with security built in |
+| [**DevOps from scratch in 2027**](https://sysadminsam-sec.github.io/devops/) | Bash to Kubernetes and monitoring, in the right order |
+| [**AI security from scratch in 2027**](https://sysadminsam-sec.github.io/aisec/) | Securing AI itself: prompt injection to your own red-team report |
 
 ### What I cover
 

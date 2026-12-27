@@ -18,6 +18,7 @@ When a video says *comment a keyword*, the guide lives here, free, no sign-up.
 | [**DevOps from scratch in 2027**](https://sysadminsam-sec.github.io/devops/) | Bash to Kubernetes and monitoring, in the right order |
 | [**AI security from scratch in 2027**](https://sysadminsam-sec.github.io/aisec/) | Securing AI itself: prompt injection to your own red-team report |
 | [**Five cybersecurity jobs, five paths**](https://sysadminsam-sec.github.io/jobs/) | SOC, forensics, cloud security, DevSecOps or pentest: what to learn for each |
+| [**Learn hacking for real, in 5 steps**](https://sysadminsam-sec.github.io/hack/) | Bandit, Wireshark, PortSwigger, Juice Shop, then the write-up: every link, in order |
 
 ### What I cover
 
